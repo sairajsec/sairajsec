@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Sairaj Dakhore 👋
 
-<!--
-**sairajsec/sairajsec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 First-year BTech student in **Cybersecurity & Forensics** at MIT World Peace University, Pune.
 
-Here are some ideas to get you started:
+🔐 Interested in cybersecurity and digital forensics — currently building my foundation, one step at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+- 🐍 **Python Fundamentals** certified (IT-ITeS Sector Skills Council Nasscom — Gold)
+- 🌱 Currently learning: Python, cybersecurity basics
+- 📍 Pune, Maharashtra, India
+
+## Connect
+- 💼 [LinkedIn](https://www.linkedin.com/in/sairaj-dakhore)
